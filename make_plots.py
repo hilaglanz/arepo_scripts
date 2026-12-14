@@ -1142,7 +1142,8 @@ def plot_range(value=['rho'], snapshotDir="output", plottingDir="plots", firstSn
                                             units_length,
                                             units_velocity, units_density, plot_velocities, plot_bfld,
                                             axes_array, ignore_types, snapshots_list=snapshots_list,
-                                            lazy_load=lazy_load, radius_overlays=radius_overlays)
+                                            lazy_load=lazy_load, radius_overlays=radius_overlays,
+                                            species_file=species_file)
 
     if not os.path.exists(plottingDir):
         os.mkdir(plottingDir)
